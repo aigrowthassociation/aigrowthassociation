@@ -1,8 +1,6 @@
 <div align="center">
 
-# AI Growth Association (AiGA)
-
-### The AI Industry Association for Global Leaders — Driving the Next Evolution of Growth
+![AI Growth Association](./assets/aiga-hero-banner.png)
 
 `EST. 2006 (MGA)  •  EVOLVED 2026 (AiGA)  •  300+ EVENTS  •  30,000+ EXECUTIVES  •  80,000+ MEETINGS  •  15 GLOBAL SUMMITS`
 
