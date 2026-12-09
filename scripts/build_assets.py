@@ -296,7 +296,7 @@ def build_metrics_streak(t: dict, data: dict) -> str:
 
 
 def build_thesis(t: dict, data: dict) -> str:
-    w, h = 960, 360
+    w, h = 960, 435
     cards_html = ""
     for idx, item in enumerate(data["thesis"], start=1):
         cards_html += f"""
@@ -564,7 +564,7 @@ def main() -> None:
         for fname, label, primary in nav_items:
             jobs.append((build_pill(t, label, primary, 152, 44), out / fname, 152, 44))
         jobs.append((build_metrics_streak(t, data), out / "metrics_streak.png", 960, 295))
-        jobs.append((build_thesis(t, data), out / "thesis.png", 960, 360))
+        jobs.append((build_thesis(t, data), out / "thesis.png", 960, 435))
         jobs.append((build_audience(t, data), out / "audience.png", 960, 420))
         for idx, prog in enumerate(data["programs"], start=1):
             jobs.append((build_program_card(t, prog, 310, 160), out / f"prog_0{idx}.png", 310, 160))
