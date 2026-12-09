@@ -119,7 +119,7 @@ Tentative 2027 schedule across 15 cities in Europe (Davos, London, Stockholm, Be
 ## Operating Model & Value Flow
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#1c2444', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#60a5fa', 'lineColor': '#64748b', 'secondaryColor': '#f1f5f9', 'tertiaryColor': '#e2e8f0'}, 'flowchart': {'curve': 'basis', 'nodeSpacing': 40, 'rankSpacing': 50}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#0A4A55', 'primaryTextColor': '#EFECE3', 'primaryBorderColor': '#D7B77C', 'lineColor': '#B9924F', 'secondaryColor': '#0D2C33', 'tertiaryColor': '#EFECE3'}, 'flowchart': {'curve': 'basis', 'nodeSpacing': 40, 'rankSpacing': 50}}}%%
 flowchart LR
     A[Global Anchor Weeks<br/>WEF Davos, NVIDIA GTC, GITEX] --> B[Regional AiGA Summits<br/>15 Cities / 4 Quarters]
     B --> C[Executive Audience<br/>62% VP to C-Suite]
